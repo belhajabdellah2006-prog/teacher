@@ -135,7 +135,7 @@ def run_nuitka():
         PYTHON, "-m", "nuitka",
         "--standalone",
         "--enable-plugin=pyside6",
-        "--windows-console-mode=disable",
+    #    "--windows-console-mode=disable",
         "--windows-icon-from-ico=" + ICON_FILE,
         "--company-name=Latigo",
         "--product-name=Latigo Teacher",
