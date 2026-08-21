@@ -1,0 +1,3 @@
+2026-08-15 06:30:20,870 - INFO - Attempting to connect to server as teacher for room 'belhaj774799'
+2026-08-15 06:30:23,835 - ERROR - Connection error (attempt 1/3): [WinError 1225] The remote computer refused the network connection
+2026-08-15 06:30:25,983 - INFO - TeacherWindow closeEvent triggered

@@ -1,0 +1,1252 @@
+[2026-08-15 12:45:39.912] 
+
+================================================================================
+[2026-08-15 12:45:39.912] 🚀 بدء تشغيل التطبيق مع التشخيص المتقدم
+[2026-08-15 12:45:39.912] ================================================================================
+[2026-08-15 12:45:39.912] ============================================================
+[2026-08-15 12:45:39.912] 🔍 sys.path عند بدء التشغيل (9 entries):
+[2026-08-15 12:45:39.912]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 12:45:39.912]   1: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 12:45:39.927]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 12:45:39.927]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 12:45:39.927]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 12:45:39.927]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 12:45:39.927]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 12:45:39.927]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 12:45:39.927]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 12:45:39.927] ============================================================
+[2026-08-15 12:45:39.927] 
+============================================================
+[2026-08-15 12:45:39.927] 🔍 مرحلة 1: التحقق من مجلد account
+[2026-08-15 12:45:39.927] ============================================================
+[2026-08-15 12:45:39.927]   BASE_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 12:45:39.927]   📁 C:\Users\Administrator\Desktop\latigo app\teacher pro\account → ✅ موجود (مجلد account)
+[2026-08-15 12:45:39.927]   📁 محتويات C:\Users\Administrator\Desktop\latigo app\teacher pro\account (محتويات account):
+[2026-08-15 12:45:39.927]     📁 account/
+[2026-08-15 12:45:39.927]     📄 account_config.py
+[2026-08-15 12:45:39.927]     📄 ApiWorker.py
+[2026-08-15 12:45:39.927]     📄 client2 - Copy.py
+[2026-08-15 12:45:39.927]     📄 client2.py
+[2026-08-15 12:45:39.927]     📄 LoginWindow.py
+[2026-08-15 12:45:39.927]     📄 ModernAccountPage.py
+[2026-08-15 12:45:39.927]     📄 MultiStepFormWindow.py
+[2026-08-15 12:45:39.927]     📄 SoundManager.py
+[2026-08-15 12:45:39.927]     📄 subscription.py
+[2026-08-15 12:45:39.927]     📄 TeacherProfileManager.py
+[2026-08-15 12:45:39.927]     📄 teacher_profile_errors.log
+[2026-08-15 12:45:39.927]     📄 ToggleSwitch.py
+[2026-08-15 12:45:39.927]     📄 token_data.json
+[2026-08-15 12:45:39.927]     📄 uploadervideo.py
+[2026-08-15 12:45:39.943]     📄 user_data.json
+[2026-08-15 12:45:39.943]     📄 __init__.py
+[2026-08-15 12:45:39.943]     📁 __pycache__/
+[2026-08-15 12:45:39.945] ✅ أضفنا C:\Users\Administrator\Desktop\latigo app\teacher pro\account إلى sys.path
+[2026-08-15 12:45:39.945] ============================================================
+[2026-08-15 12:45:39.945] 🔍 sys.path بعد إضافة account (10 entries):
+[2026-08-15 12:45:39.945]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 12:45:39.945]   1: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 12:45:39.945]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 12:45:39.945]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 12:45:39.945]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 12:45:39.945]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 12:45:39.945]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 12:45:39.945]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 12:45:39.945]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 12:45:39.945]   9: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 12:45:39.945] ============================================================
+[2026-08-15 12:45:39.945] 
+============================================================
+[2026-08-15 12:45:39.945] 🔍 مرحلة 2: استيراد وحدات account
+[2026-08-15 12:45:39.945] ============================================================
+[2026-08-15 12:45:39.945] 
+📦 محاولة استيراد account.client2...
+[2026-08-15 12:45:39.945]   استيراد TokenManager من account.client2
+[2026-08-15 12:45:41.219]   ✅ TokenManager مستورد بنجاح
+[2026-08-15 12:45:41.219] 
+📦 محاولة استيراد account.ApiWorker...
+[2026-08-15 12:45:41.219]   استيراد ApiWorker من account.ApiWorker
+[2026-08-15 12:45:41.219]   ✅ ApiWorker مستورد بنجاح
+[2026-08-15 12:45:41.219] 
+📦 محاولة استيراد account.LoginWindow...
+[2026-08-15 12:45:41.219]   استيراد LoginWindow من account.LoginWindow
+[2026-08-15 12:45:41.219]   ✅ LoginWindow مستورد بنجاح
+[2026-08-15 12:45:41.219] 
+📦 محاولة استيراد account.MultiStepFormWindow...
+[2026-08-15 12:45:41.234]   استيراد MultiStepFormWindow من account.MultiStepFormWindow
+[2026-08-15 12:45:41.234]   ✅ MultiStepFormWindow مستورد بنجاح
+[2026-08-15 12:45:41.234] 
+📦 محاولة استيراد account.ModernAccountPage...
+[2026-08-15 12:45:41.234]   استيراد ModernAccountPage من account.ModernAccountPage
+[2026-08-15 12:45:41.234]   ✅ ModernAccountPage مستورد بنجاح
+[2026-08-15 12:45:41.234] 
+📦 محاولة استيراد account.account_config...
+[2026-08-15 12:45:41.234]   استيراد account_config من account.account_config
+[2026-08-15 12:45:41.234]   ✅ account_config مستورد بنجاح
+[2026-08-15 12:45:41.234] 
+📦 محاولة استيراد account.SoundManager...
+[2026-08-15 12:45:41.234]   استيراد sound_manager من account.SoundManager
+[2026-08-15 12:45:41.234]   ✅ sound_manager مستورد بنجاح
+[2026-08-15 12:45:41.247] 
+============================================================
+[2026-08-15 12:45:41.247] 📊 ملخص استيراد وحدات account
+[2026-08-15 12:45:41.247] ============================================================
+[2026-08-15 12:45:41.247]   ✅ AccountTokenManager: <class 'account.client2.TokenManager'>
+[2026-08-15 12:45:41.247]   ✅ ApiWorker: <class 'account.ApiWorker.ApiWorker'>
+[2026-08-15 12:45:41.251]   ✅ LoginWindow: <class 'account.LoginWindow.LoginWindow'>
+[2026-08-15 12:45:41.251]   ✅ MultiStepFormWindow: <class 'account.MultiStepFormWindow.MultiStepFormWindow'>
+[2026-08-15 12:45:41.251]   ✅ ModernAccountPage: <class 'account.ModernAccountPage.ModernAccountPage'>
+[2026-08-15 12:45:41.251]   ✅ account_config: <account.account_config.AccountConfig object at 0x000001C3A0B7D8D0>
+[2026-08-15 12:45:41.251]   ✅ sound_manager: <account.SoundManager.SoundManager object at 0x000001C3AA8F9D10>
+[2026-08-15 12:45:41.251] 
+✅ تم استيراد جميع وحدات account بنجاح!
+[2026-08-15 12:45:41.251] 
+✅ ACCOUNT_AVAILABLE = True
+[2026-08-15 12:45:41.251] 
+============================================================
+[2026-08-15 12:45:41.251] 🔍 مرحلة 3: استيراد الوحدات الجذرية (config, token_manager, ui, browser, pdfviewer, graph, eyesai, tree)
+[2026-08-15 12:45:41.251] ============================================================
+[2026-08-15 12:45:41.251] 
+📦 محاولة استيراد الوحدات الجذرية...
+[2026-08-15 12:45:41.251] 
+📦 محاولة استيراد config...
+[2026-08-15 12:45:41.251]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py
+[2026-08-15 12:45:41.251]   ✅ config مستورد بنجاح
+[2026-08-15 12:45:41.251] 
+📦 محاولة استيراد token_manager...
+[2026-08-15 12:45:41.251]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\token_manager.py
+[2026-08-15 12:45:41.251]   ✅ token_manager مستورد بنجاح
+[2026-08-15 12:45:41.251] 
+📦 محاولة استيراد ui...
+[2026-08-15 12:45:41.251]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\ui.py
+[2026-08-15 12:45:41.297]   ✅ ui مستورد بنجاح
+[2026-08-15 12:45:41.297] 
+============================================================
+[2026-08-15 12:45:41.297] 🔍 مرحلة 4: استيراد وحدات المجلدات الفرعية (quiz, poll, chat, StudentManager, quizviewer, stream1, eyesai, feedback)
+[2026-08-15 12:45:41.297] ============================================================
+[2026-08-15 12:45:41.297] 
+📦 محاولة استيراد وحدات المجلدات الفرعية...
+[2026-08-15 12:45:41.297] 
+📦 محاولة استيراد quiz (quiz.quiz)...
+[2026-08-15 12:45:41.297]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quiz\quiz.py
+[2026-08-15 12:45:41.439]   ✅ quiz مستورد بنجاح
+[2026-08-15 12:45:41.447] 
+📦 محاولة استيراد poll (poll.poll)...
+[2026-08-15 12:45:41.447]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\poll\poll.py
+[2026-08-15 12:45:41.471]   ✅ poll مستورد بنجاح
+[2026-08-15 12:45:41.471] 
+📦 محاولة استيراد StudentManager (StudentManager.StudentManager)...
+[2026-08-15 12:45:41.471]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\StudentManager\StudentManager.py
+[2026-08-15 12:45:41.487]   ✅ StudentManager مستورد بنجاح
+[2026-08-15 12:45:41.487] 
+📦 محاولة استيراد quizviewer (quizviewer.quizviewer)...
+[2026-08-15 12:45:41.487]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quizviewer\quizviewer.py
+[2026-08-15 12:45:41.487]   ✅ quizviewer مستورد بنجاح
+[2026-08-15 12:45:41.502] 
+📦 محاولة استيراد stream1 (stream1.streamer)...
+[2026-08-15 12:45:41.502]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\stream1\streamer.py
+[2026-08-15 12:45:41.547]   ✅ stream1 مستورد بنجاح
+[2026-08-15 12:45:41.547] 
+📦 محاولة استيراد eyesai (eyes.aidashboard)...
+[2026-08-15 12:45:41.549]   ⚠️ ملف غير موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\eyes\aidashboard.py
+[2026-08-15 12:45:41.549]   ✅ Created placeholder: C:\Users\Administrator\Desktop\latigo app\teacher pro\eyes\aidashboard.py
+[2026-08-15 12:45:41.565]   ✅ eyesai مستورد بنجاح
+[2026-08-15 12:45:41.565] 
+📦 محاولة استيراد feedback (feedback.feedback)...
+[2026-08-15 12:45:41.565]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\feedback\feedback.py
+[2026-08-15 12:45:41.565]   ✅ feedback مستورد بنجاح
+[2026-08-15 12:45:41.565] 
+============================================================
+[2026-08-15 12:45:41.581] 🔍 مرحلة 5: استيراد PySide6
+[2026-08-15 12:45:41.581] ============================================================
+[2026-08-15 12:45:41.581] 
+📦 محاولة استيراد PySide6...
+[2026-08-15 12:45:41.581]   ✅ PySide6 مستورد بنجاح
+[2026-08-15 12:45:41.581] 
+============================================================
+[2026-08-15 12:45:41.581] ✅ التشخيص مكتمل - بدء تهيئة التطبيق
+[2026-08-15 12:45:41.581] ============================================================
+[2026-08-15 12:45:45.874] 🔧 AccountIntegrationWidget.__init__() called
+[2026-08-15 12:45:45.876]   ACCOUNT_AVAILABLE from config: True
+[2026-08-15 12:45:45.877]   Account available, scheduling auto-login check
+[2026-08-15 12:45:47.566] 🔍 check_auto_login() called
+[2026-08-15 12:45:47.602]   ACCOUNT_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 12:45:47.604]   token_txt_path = C:\Users\Administrator\Desktop\latigo app\teacher pro\account\token.txt
+[2026-08-15 12:45:47.983]   TokenManager.load_tokens() returned True
+[2026-08-15 12:45:47.984]   Found saved tokens, attempting auto-login...
+[2026-08-15 12:45:47.984]   show_loading_screen()
+[2026-08-15 12:45:47.994]   Updated account_config with saved tokens
+[2026-08-15 12:45:47.995] 🔍 validate_token_and_login() called, from_txt=False
+[2026-08-15 12:45:47.998]   api_base_url = https://localhost:8443
+[2026-08-15 12:45:47.999]   Started validation worker
+[2026-08-15 12:45:48.166]   Token validation response status: 200
+[2026-08-15 12:45:48.178]   on_response called
+[2026-08-15 12:45:48.191]   Token validated successfully
+[2026-08-15 12:45:49.364]   Set token manager with username abdollah.belhaj
+[2026-08-15 12:45:49.365]   Synced token with server
+[2026-08-15 12:45:49.366]   show_dashboard() called
+[2026-08-15 12:45:49.371]   Could not import page config: cannot import name 'config' from 'config' (C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py)
+[2026-08-15 12:45:49.827]   Synced language to dashboard: en
+[2026-08-15 12:45:49.907]   Created ModernAccountPage instance
+[2026-08-15 12:45:49.909]   Switched to dashboard
+[2026-08-15 13:25:08.960] 
+
+================================================================================
+[2026-08-15 13:25:08.960] 🚀 بدء تشغيل التطبيق مع التشخيص المتقدم
+[2026-08-15 13:25:08.960] ================================================================================
+[2026-08-15 13:25:08.960] ============================================================
+[2026-08-15 13:25:08.960] 🔍 sys.path عند بدء التشغيل (9 entries):
+[2026-08-15 13:25:08.960]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 13:25:08.960]   1: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 13:25:08.960]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 13:25:08.960]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 13:25:08.960]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 13:25:08.960]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 13:25:08.960]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 13:25:08.960]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 13:25:08.960]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 13:25:08.968] ============================================================
+[2026-08-15 13:25:08.968] 
+============================================================
+[2026-08-15 13:25:08.968] 🔍 مرحلة 1: التحقق من مجلد account
+[2026-08-15 13:25:08.968] ============================================================
+[2026-08-15 13:25:08.968]   BASE_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 13:25:08.968]   📁 C:\Users\Administrator\Desktop\latigo app\teacher pro\account → ✅ موجود (مجلد account)
+[2026-08-15 13:25:08.968]   📁 محتويات C:\Users\Administrator\Desktop\latigo app\teacher pro\account (محتويات account):
+[2026-08-15 13:25:08.968]     📁 account/
+[2026-08-15 13:25:08.968]     📄 account_config.py
+[2026-08-15 13:25:08.968]     📄 ApiWorker.py
+[2026-08-15 13:25:08.968]     📄 client2 - Copy.py
+[2026-08-15 13:25:08.968]     📄 client2.py
+[2026-08-15 13:25:08.968]     📄 LoginWindow.py
+[2026-08-15 13:25:08.976]     📄 ModernAccountPage.py
+[2026-08-15 13:25:08.976]     📄 MultiStepFormWindow.py
+[2026-08-15 13:25:08.976]     📄 SoundManager.py
+[2026-08-15 13:25:08.976]     📄 subscription.py
+[2026-08-15 13:25:08.978]     📄 TeacherProfileManager.py
+[2026-08-15 13:25:08.978]     📄 teacher_profile_errors.log
+[2026-08-15 13:25:08.978]     📄 ToggleSwitch.py
+[2026-08-15 13:25:08.978]     📄 uploadervideo.py
+[2026-08-15 13:25:08.978]     📄 __init__.py
+[2026-08-15 13:25:08.978]     📁 __pycache__/
+[2026-08-15 13:25:08.978] ✅ أضفنا C:\Users\Administrator\Desktop\latigo app\teacher pro\account إلى sys.path
+[2026-08-15 13:25:08.978] ============================================================
+[2026-08-15 13:25:08.978] 🔍 sys.path بعد إضافة account (10 entries):
+[2026-08-15 13:25:08.978]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 13:25:08.978]   1: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 13:25:08.978]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 13:25:08.978]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 13:25:08.978]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 13:25:08.978]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 13:25:08.978]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 13:25:08.978]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 13:25:08.978]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 13:25:08.978]   9: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 13:25:08.978] ============================================================
+[2026-08-15 13:25:08.978] 
+============================================================
+[2026-08-15 13:25:08.978] 🔍 مرحلة 2: استيراد وحدات account
+[2026-08-15 13:25:08.978] ============================================================
+[2026-08-15 13:25:08.978] 
+📦 محاولة استيراد account.client2...
+[2026-08-15 13:25:08.988]   استيراد TokenManager من account.client2
+[2026-08-15 13:25:10.658]   ✅ TokenManager مستورد بنجاح
+[2026-08-15 13:25:10.664] 
+📦 محاولة استيراد account.ApiWorker...
+[2026-08-15 13:25:10.664]   استيراد ApiWorker من account.ApiWorker
+[2026-08-15 13:25:10.664]   ✅ ApiWorker مستورد بنجاح
+[2026-08-15 13:25:10.664] 
+📦 محاولة استيراد account.LoginWindow...
+[2026-08-15 13:25:10.664]   استيراد LoginWindow من account.LoginWindow
+[2026-08-15 13:25:10.664]   ✅ LoginWindow مستورد بنجاح
+[2026-08-15 13:25:10.668] 
+📦 محاولة استيراد account.MultiStepFormWindow...
+[2026-08-15 13:25:10.668]   استيراد MultiStepFormWindow من account.MultiStepFormWindow
+[2026-08-15 13:25:10.668]   ✅ MultiStepFormWindow مستورد بنجاح
+[2026-08-15 13:25:10.668] 
+📦 محاولة استيراد account.ModernAccountPage...
+[2026-08-15 13:25:10.668]   استيراد ModernAccountPage من account.ModernAccountPage
+[2026-08-15 13:25:10.668]   ✅ ModernAccountPage مستورد بنجاح
+[2026-08-15 13:25:10.668] 
+📦 محاولة استيراد account.account_config...
+[2026-08-15 13:25:10.668]   استيراد account_config من account.account_config
+[2026-08-15 13:25:10.668]   ✅ account_config مستورد بنجاح
+[2026-08-15 13:25:10.668] 
+📦 محاولة استيراد account.SoundManager...
+[2026-08-15 13:25:10.668]   استيراد sound_manager من account.SoundManager
+[2026-08-15 13:25:10.668]   ✅ sound_manager مستورد بنجاح
+[2026-08-15 13:25:10.668] 
+============================================================
+[2026-08-15 13:25:10.668] 📊 ملخص استيراد وحدات account
+[2026-08-15 13:25:10.668] ============================================================
+[2026-08-15 13:25:10.668]   ✅ AccountTokenManager: <class 'account.client2.TokenManager'>
+[2026-08-15 13:25:10.668]   ✅ ApiWorker: <class 'account.ApiWorker.ApiWorker'>
+[2026-08-15 13:25:10.678]   ✅ LoginWindow: <class 'account.LoginWindow.LoginWindow'>
+[2026-08-15 13:25:10.678]   ✅ MultiStepFormWindow: <class 'account.MultiStepFormWindow.MultiStepFormWindow'>
+[2026-08-15 13:25:10.678]   ✅ ModernAccountPage: <class 'account.ModernAccountPage.ModernAccountPage'>
+[2026-08-15 13:25:10.678]   ✅ account_config: <account.account_config.AccountConfig object at 0x000002CB58B39310>
+[2026-08-15 13:25:10.678]   ✅ sound_manager: <account.SoundManager.SoundManager object at 0x000002CB628F0FD0>
+[2026-08-15 13:25:10.680] 
+✅ تم استيراد جميع وحدات account بنجاح!
+[2026-08-15 13:25:10.680] 
+✅ ACCOUNT_AVAILABLE = True
+[2026-08-15 13:25:10.680] 
+============================================================
+[2026-08-15 13:25:10.680] 🔍 مرحلة 3: استيراد الوحدات الجذرية (config, token_manager, ui, browser, pdfviewer, graph, eyesai, tree)
+[2026-08-15 13:25:10.680] ============================================================
+[2026-08-15 13:25:10.680] 
+📦 محاولة استيراد الوحدات الجذرية...
+[2026-08-15 13:25:10.680] 
+📦 محاولة استيراد config...
+[2026-08-15 13:25:10.680]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py
+[2026-08-15 13:25:10.680]   ✅ config مستورد بنجاح
+[2026-08-15 13:25:10.680] 
+📦 محاولة استيراد token_manager...
+[2026-08-15 13:25:10.680]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\token_manager.py
+[2026-08-15 13:25:10.680]   ✅ token_manager مستورد بنجاح
+[2026-08-15 13:25:10.680] 
+📦 محاولة استيراد ui...
+[2026-08-15 13:25:10.680]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\ui.py
+[2026-08-15 13:25:10.768]   ✅ ui مستورد بنجاح
+[2026-08-15 13:25:10.768] 
+============================================================
+[2026-08-15 13:25:10.768] 🔍 مرحلة 4: استيراد وحدات المجلدات الفرعية (quiz, poll, chat, StudentManager, quizviewer, stream1, eyesai, feedback)
+[2026-08-15 13:25:10.768] ============================================================
+[2026-08-15 13:25:10.768] 
+📦 محاولة استيراد وحدات المجلدات الفرعية...
+[2026-08-15 13:25:10.768] 
+📦 محاولة استيراد quiz (quiz.quiz)...
+[2026-08-15 13:25:10.768]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quiz\quiz.py
+[2026-08-15 13:25:10.981]   ✅ quiz مستورد بنجاح
+[2026-08-15 13:25:10.981] 
+📦 محاولة استيراد poll (poll.poll)...
+[2026-08-15 13:25:10.981]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\poll\poll.py
+[2026-08-15 13:25:11.044]   ✅ poll مستورد بنجاح
+[2026-08-15 13:25:11.044] 
+📦 محاولة استيراد StudentManager (StudentManager.StudentManager)...
+[2026-08-15 13:25:11.044]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\StudentManager\StudentManager.py
+[2026-08-15 13:25:11.048]   ✅ StudentManager مستورد بنجاح
+[2026-08-15 13:25:11.048] 
+📦 محاولة استيراد quizviewer (quizviewer.quizviewer)...
+[2026-08-15 13:25:11.048]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quizviewer\quizviewer.py
+[2026-08-15 13:25:11.060]   ✅ quizviewer مستورد بنجاح
+[2026-08-15 13:25:11.060] 
+📦 محاولة استيراد stream1 (stream1.streamer)...
+[2026-08-15 13:25:11.060]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\stream1\streamer.py
+[2026-08-15 13:25:11.078]   ✅ stream1 مستورد بنجاح
+[2026-08-15 13:25:11.078] 
+📦 محاولة استيراد feedback (feedback.feedback)...
+[2026-08-15 13:25:11.078]   ⚠️ ملف غير موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\feedback\feedback.py
+[2026-08-15 13:25:11.078]   ✅ Created placeholder: C:\Users\Administrator\Desktop\latigo app\teacher pro\feedback\feedback.py
+[2026-08-15 13:25:11.088]   ✅ feedback مستورد بنجاح
+[2026-08-15 13:25:11.088] 
+============================================================
+[2026-08-15 13:25:11.088] 🔍 مرحلة 5: استيراد PySide6
+[2026-08-15 13:25:11.088] ============================================================
+[2026-08-15 13:25:11.091] 
+📦 محاولة استيراد PySide6...
+[2026-08-15 13:25:11.098]   ✅ PySide6 مستورد بنجاح
+[2026-08-15 13:25:11.098] 
+============================================================
+[2026-08-15 13:25:11.098] ✅ التشخيص مكتمل - بدء تهيئة التطبيق
+[2026-08-15 13:25:11.098] ============================================================
+[2026-08-15 13:25:52.516] 
+
+================================================================================
+[2026-08-15 13:25:52.516] 🚀 بدء تشغيل التطبيق مع التشخيص المتقدم
+[2026-08-15 13:25:52.516] ================================================================================
+[2026-08-15 13:25:52.516] ============================================================
+[2026-08-15 13:25:52.516] 🔍 sys.path عند بدء التشغيل (9 entries):
+[2026-08-15 13:25:52.516]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 13:25:52.516]   1: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 13:25:52.519]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 13:25:52.519]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 13:25:52.519]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 13:25:52.519]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 13:25:52.519]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 13:25:52.519]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 13:25:52.519]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 13:25:52.519] ============================================================
+[2026-08-15 13:25:52.519] 
+============================================================
+[2026-08-15 13:25:52.519] 🔍 مرحلة 1: التحقق من مجلد account
+[2026-08-15 13:25:52.519] ============================================================
+[2026-08-15 13:25:52.519]   BASE_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 13:25:52.519]   📁 C:\Users\Administrator\Desktop\latigo app\teacher pro\account → ✅ موجود (مجلد account)
+[2026-08-15 13:25:52.519]   📁 محتويات C:\Users\Administrator\Desktop\latigo app\teacher pro\account (محتويات account):
+[2026-08-15 13:25:52.519]     📁 account/
+[2026-08-15 13:25:52.519]     📄 account_config.py
+[2026-08-15 13:25:52.519]     📄 ApiWorker.py
+[2026-08-15 13:25:52.519]     📄 client2 - Copy.py
+[2026-08-15 13:25:52.519]     📄 client2.py
+[2026-08-15 13:25:52.519]     📄 LoginWindow.py
+[2026-08-15 13:25:52.519]     📄 ModernAccountPage.py
+[2026-08-15 13:25:52.519]     📄 MultiStepFormWindow.py
+[2026-08-15 13:25:52.519]     📄 SoundManager.py
+[2026-08-15 13:25:52.519]     📄 subscription.py
+[2026-08-15 13:25:52.519]     📄 TeacherProfileManager.py
+[2026-08-15 13:25:52.519]     📄 teacher_profile_errors.log
+[2026-08-15 13:25:52.519]     📄 ToggleSwitch.py
+[2026-08-15 13:25:52.529]     📄 token.txt
+[2026-08-15 13:25:52.529]     📄 token_data.json
+[2026-08-15 13:25:52.530]     📄 uploadervideo.py
+[2026-08-15 13:25:52.530]     📄 user_data.json
+[2026-08-15 13:25:52.530]     📄 __init__.py
+[2026-08-15 13:25:52.530]     📁 __pycache__/
+[2026-08-15 13:25:52.530] ✅ أضفنا C:\Users\Administrator\Desktop\latigo app\teacher pro\account إلى sys.path
+[2026-08-15 13:25:52.530] ============================================================
+[2026-08-15 13:25:52.532] 🔍 sys.path بعد إضافة account (10 entries):
+[2026-08-15 13:25:52.532]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 13:25:52.532]   1: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 13:25:52.532]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 13:25:52.532]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 13:25:52.532]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 13:25:52.532]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 13:25:52.532]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 13:25:52.532]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 13:25:52.532]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 13:25:52.532]   9: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 13:25:52.532] ============================================================
+[2026-08-15 13:25:52.532] 
+============================================================
+[2026-08-15 13:25:52.532] 🔍 مرحلة 2: استيراد وحدات account
+[2026-08-15 13:25:52.532] ============================================================
+[2026-08-15 13:25:52.532] 
+📦 محاولة استيراد account.client2...
+[2026-08-15 13:25:52.532]   استيراد TokenManager من account.client2
+[2026-08-15 13:25:53.260]   ✅ TokenManager مستورد بنجاح
+[2026-08-15 13:25:53.260] 
+📦 محاولة استيراد account.ApiWorker...
+[2026-08-15 13:25:53.260]   استيراد ApiWorker من account.ApiWorker
+[2026-08-15 13:25:53.260]   ✅ ApiWorker مستورد بنجاح
+[2026-08-15 13:25:53.260] 
+📦 محاولة استيراد account.LoginWindow...
+[2026-08-15 13:25:53.260]   استيراد LoginWindow من account.LoginWindow
+[2026-08-15 13:25:53.260]   ✅ LoginWindow مستورد بنجاح
+[2026-08-15 13:25:53.260] 
+📦 محاولة استيراد account.MultiStepFormWindow...
+[2026-08-15 13:25:53.260]   استيراد MultiStepFormWindow من account.MultiStepFormWindow
+[2026-08-15 13:25:53.260]   ✅ MultiStepFormWindow مستورد بنجاح
+[2026-08-15 13:25:53.270] 
+📦 محاولة استيراد account.ModernAccountPage...
+[2026-08-15 13:25:53.270]   استيراد ModernAccountPage من account.ModernAccountPage
+[2026-08-15 13:25:53.270]   ✅ ModernAccountPage مستورد بنجاح
+[2026-08-15 13:25:53.270] 
+📦 محاولة استيراد account.account_config...
+[2026-08-15 13:25:53.270]   استيراد account_config من account.account_config
+[2026-08-15 13:25:53.270]   ✅ account_config مستورد بنجاح
+[2026-08-15 13:25:53.270] 
+📦 محاولة استيراد account.SoundManager...
+[2026-08-15 13:25:53.270]   استيراد sound_manager من account.SoundManager
+[2026-08-15 13:25:53.270]   ✅ sound_manager مستورد بنجاح
+[2026-08-15 13:25:53.270] 
+============================================================
+[2026-08-15 13:25:53.270] 📊 ملخص استيراد وحدات account
+[2026-08-15 13:25:53.270] ============================================================
+[2026-08-15 13:25:53.270]   ✅ AccountTokenManager: <class 'account.client2.TokenManager'>
+[2026-08-15 13:25:53.270]   ✅ ApiWorker: <class 'account.ApiWorker.ApiWorker'>
+[2026-08-15 13:25:53.270]   ✅ LoginWindow: <class 'account.LoginWindow.LoginWindow'>
+[2026-08-15 13:25:53.270]   ✅ MultiStepFormWindow: <class 'account.MultiStepFormWindow.MultiStepFormWindow'>
+[2026-08-15 13:25:53.270]   ✅ ModernAccountPage: <class 'account.ModernAccountPage.ModernAccountPage'>
+[2026-08-15 13:25:53.270]   ✅ account_config: <account.account_config.AccountConfig object at 0x0000025B92825650>
+[2026-08-15 13:25:53.270]   ✅ sound_manager: <account.SoundManager.SoundManager object at 0x0000025B9B5E1990>
+[2026-08-15 13:25:53.270] 
+✅ تم استيراد جميع وحدات account بنجاح!
+[2026-08-15 13:25:53.279] 
+✅ ACCOUNT_AVAILABLE = True
+[2026-08-15 13:25:53.279] 
+============================================================
+[2026-08-15 13:25:53.279] 🔍 مرحلة 3: استيراد الوحدات الجذرية (config, token_manager, ui, browser, pdfviewer, graph, eyesai, tree)
+[2026-08-15 13:25:53.279] ============================================================
+[2026-08-15 13:25:53.279] 
+📦 محاولة استيراد الوحدات الجذرية...
+[2026-08-15 13:25:53.279] 
+📦 محاولة استيراد config...
+[2026-08-15 13:25:53.279]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py
+[2026-08-15 13:25:53.279]   ✅ config مستورد بنجاح
+[2026-08-15 13:25:53.279] 
+📦 محاولة استيراد token_manager...
+[2026-08-15 13:25:53.279]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\token_manager.py
+[2026-08-15 13:25:53.279]   ✅ token_manager مستورد بنجاح
+[2026-08-15 13:25:53.279] 
+📦 محاولة استيراد ui...
+[2026-08-15 13:25:53.279]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\ui.py
+[2026-08-15 13:25:53.301]   ✅ ui مستورد بنجاح
+[2026-08-15 13:25:53.301] 
+============================================================
+[2026-08-15 13:25:53.301] 🔍 مرحلة 4: استيراد وحدات المجلدات الفرعية (quiz, poll, chat, StudentManager, quizviewer, stream1, eyesai, feedback)
+[2026-08-15 13:25:53.301] ============================================================
+[2026-08-15 13:25:53.301] 
+📦 محاولة استيراد وحدات المجلدات الفرعية...
+[2026-08-15 13:25:53.301] 
+📦 محاولة استيراد quiz (quiz.quiz)...
+[2026-08-15 13:25:53.301]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quiz\quiz.py
+[2026-08-15 13:25:53.400]   ✅ quiz مستورد بنجاح
+[2026-08-15 13:25:53.400] 
+📦 محاولة استيراد poll (poll.poll)...
+[2026-08-15 13:25:53.400]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\poll\poll.py
+[2026-08-15 13:25:53.413]   ✅ poll مستورد بنجاح
+[2026-08-15 13:25:53.413] 
+📦 محاولة استيراد StudentManager (StudentManager.StudentManager)...
+[2026-08-15 13:25:53.413]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\StudentManager\StudentManager.py
+[2026-08-15 13:25:53.419]   ✅ StudentManager مستورد بنجاح
+[2026-08-15 13:25:53.419] 
+📦 محاولة استيراد quizviewer (quizviewer.quizviewer)...
+[2026-08-15 13:25:53.419]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quizviewer\quizviewer.py
+[2026-08-15 13:25:53.419]   ✅ quizviewer مستورد بنجاح
+[2026-08-15 13:25:53.429] 
+📦 محاولة استيراد stream1 (stream1.streamer)...
+[2026-08-15 13:25:53.430]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\stream1\streamer.py
+[2026-08-15 13:25:53.430]   ✅ stream1 مستورد بنجاح
+[2026-08-15 13:25:53.430] 
+📦 محاولة استيراد feedback (feedback.feedback)...
+[2026-08-15 13:25:53.430]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\feedback\feedback.py
+[2026-08-15 13:25:53.440]   ✅ feedback مستورد بنجاح
+[2026-08-15 13:25:53.440] 
+============================================================
+[2026-08-15 13:25:53.440] 🔍 مرحلة 5: استيراد PySide6
+[2026-08-15 13:25:53.440] ============================================================
+[2026-08-15 13:25:53.440] 
+📦 محاولة استيراد PySide6...
+[2026-08-15 13:25:53.445]   ✅ PySide6 مستورد بنجاح
+[2026-08-15 13:25:53.445] 
+============================================================
+[2026-08-15 13:25:53.445] ✅ التشخيص مكتمل - بدء تهيئة التطبيق
+[2026-08-15 13:25:53.445] ============================================================
+[2026-08-15 13:25:56.426] 🔧 AccountIntegrationWidget.__init__() called
+[2026-08-15 13:25:56.427]   ACCOUNT_AVAILABLE from config: True
+[2026-08-15 13:25:56.427]   Account available, scheduling auto-login check
+[2026-08-15 13:25:57.323] 🔍 check_auto_login() called
+[2026-08-15 13:25:57.324]   ACCOUNT_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 13:25:57.327]   token_txt_path = C:\Users\Administrator\Desktop\latigo app\teacher pro\account\token.txt
+[2026-08-15 13:25:57.497]   TokenManager.load_tokens() returned True
+[2026-08-15 13:25:57.498]   Found saved tokens, attempting auto-login...
+[2026-08-15 13:25:57.498]   show_loading_screen()
+[2026-08-15 13:25:57.503]   Updated account_config with saved tokens
+[2026-08-15 13:25:57.503] 🔍 validate_token_and_login() called, from_txt=False
+[2026-08-15 13:25:57.504]   api_base_url = https://localhost:8443
+[2026-08-15 13:25:57.504]   Started validation worker
+[2026-08-15 13:25:57.545]   Token validation response status: 200
+[2026-08-15 13:25:57.556]   on_response called
+[2026-08-15 13:25:57.557]   Token validated successfully
+[2026-08-15 13:25:58.004]   Set token manager with username abdollah.belhaj
+[2026-08-15 13:25:58.005]   Synced token with server
+[2026-08-15 13:25:58.005]   show_dashboard() called
+[2026-08-15 13:25:58.006]   Could not import page config: cannot import name 'config' from 'config' (C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py)
+[2026-08-15 13:25:58.185]   Synced language to dashboard: en
+[2026-08-15 13:25:58.224]   Created ModernAccountPage instance
+[2026-08-15 13:25:58.225]   Switched to dashboard
+[2026-08-15 23:27:12.904] 
+
+================================================================================
+[2026-08-15 23:27:12.904] 🚀 بدء تشغيل التطبيق مع التشخيص المتقدم
+[2026-08-15 23:27:12.907] ================================================================================
+[2026-08-15 23:27:12.907] ============================================================
+[2026-08-15 23:27:12.907] 🔍 sys.path عند بدء التشغيل (9 entries):
+[2026-08-15 23:27:12.909]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:27:12.909]   1: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:27:12.909]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:27:12.909]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:27:12.909]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:27:12.910]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:27:12.910]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:27:12.912]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:27:12.912]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:27:12.912] ============================================================
+[2026-08-15 23:27:12.912] 
+============================================================
+[2026-08-15 23:27:12.912] 🔍 مرحلة 1: التحقق من مجلد account
+[2026-08-15 23:27:12.912] ============================================================
+[2026-08-15 23:27:12.912]   BASE_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:27:12.915]   📁 C:\Users\Administrator\Desktop\latigo app\teacher pro\account → ✅ موجود (مجلد account)
+[2026-08-15 23:27:12.915]   📁 محتويات C:\Users\Administrator\Desktop\latigo app\teacher pro\account (محتويات account):
+[2026-08-15 23:27:12.916]     📁 account/
+[2026-08-15 23:27:12.916]     📄 account_config.py
+[2026-08-15 23:27:12.916]     📄 ApiWorker.py
+[2026-08-15 23:27:12.918]     📄 client2 - Copy.py
+[2026-08-15 23:27:12.918]     📄 client2.py
+[2026-08-15 23:27:12.919]     📄 LoginWindow.py
+[2026-08-15 23:27:12.919]     📄 ModernAccountPage.py
+[2026-08-15 23:27:12.920]     📄 MultiStepFormWindow.py
+[2026-08-15 23:27:12.920]     📄 SoundManager.py
+[2026-08-15 23:27:12.922]     📄 subscription.py
+[2026-08-15 23:27:12.922]     📄 TeacherProfileManager.py
+[2026-08-15 23:27:12.923]     📄 teacher_profile_errors.log
+[2026-08-15 23:27:12.923]     📄 ToggleSwitch.py
+[2026-08-15 23:27:12.924]     📄 token_data.json
+[2026-08-15 23:27:12.925]     📄 uploadervideo.py
+[2026-08-15 23:27:12.926]     📄 user_data.json
+[2026-08-15 23:27:12.927]     📄 __init__.py
+[2026-08-15 23:27:12.927]     📁 __pycache__/
+[2026-08-15 23:27:12.927] ✅ أضفنا C:\Users\Administrator\Desktop\latigo app\teacher pro\account إلى sys.path
+[2026-08-15 23:27:12.931] ============================================================
+[2026-08-15 23:27:12.931] 🔍 sys.path بعد إضافة account (10 entries):
+[2026-08-15 23:27:12.931]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 23:27:12.931]   1: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:27:12.931]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:27:12.933]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:27:12.934]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:27:12.935]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:27:12.935]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:27:12.935]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:27:12.935]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:27:12.936]   9: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:27:12.936] ============================================================
+[2026-08-15 23:27:12.937] 
+============================================================
+[2026-08-15 23:27:12.937] 🔍 مرحلة 2: استيراد وحدات account
+[2026-08-15 23:27:12.937] ============================================================
+[2026-08-15 23:27:12.937] 
+📦 محاولة استيراد account.client2...
+[2026-08-15 23:27:12.937]   استيراد TokenManager من account.client2
+[2026-08-15 23:27:14.872]   ✅ TokenManager مستورد بنجاح
+[2026-08-15 23:27:14.900] 
+📦 محاولة استيراد account.ApiWorker...
+[2026-08-15 23:27:14.910]   استيراد ApiWorker من account.ApiWorker
+[2026-08-15 23:27:14.910]   ✅ ApiWorker مستورد بنجاح
+[2026-08-15 23:27:14.914] 
+📦 محاولة استيراد account.LoginWindow...
+[2026-08-15 23:27:14.916]   استيراد LoginWindow من account.LoginWindow
+[2026-08-15 23:27:14.916]   ✅ LoginWindow مستورد بنجاح
+[2026-08-15 23:27:14.917] 
+📦 محاولة استيراد account.MultiStepFormWindow...
+[2026-08-15 23:27:14.917]   استيراد MultiStepFormWindow من account.MultiStepFormWindow
+[2026-08-15 23:27:14.918]   ✅ MultiStepFormWindow مستورد بنجاح
+[2026-08-15 23:27:14.919] 
+📦 محاولة استيراد account.ModernAccountPage...
+[2026-08-15 23:27:14.919]   استيراد ModernAccountPage من account.ModernAccountPage
+[2026-08-15 23:27:14.919]   ✅ ModernAccountPage مستورد بنجاح
+[2026-08-15 23:27:14.921] 
+📦 محاولة استيراد account.account_config...
+[2026-08-15 23:27:14.921]   استيراد account_config من account.account_config
+[2026-08-15 23:27:14.922]   ✅ account_config مستورد بنجاح
+[2026-08-15 23:27:14.922] 
+📦 محاولة استيراد account.SoundManager...
+[2026-08-15 23:27:14.923]   استيراد sound_manager من account.SoundManager
+[2026-08-15 23:27:14.923]   ✅ sound_manager مستورد بنجاح
+[2026-08-15 23:27:14.923] 
+============================================================
+[2026-08-15 23:27:14.924] 📊 ملخص استيراد وحدات account
+[2026-08-15 23:27:14.924] ============================================================
+[2026-08-15 23:27:14.924]   ✅ AccountTokenManager: <class 'account.client2.TokenManager'>
+[2026-08-15 23:27:14.924]   ✅ ApiWorker: <class 'account.ApiWorker.ApiWorker'>
+[2026-08-15 23:27:14.925]   ✅ LoginWindow: <class 'account.LoginWindow.LoginWindow'>
+[2026-08-15 23:27:14.925]   ✅ MultiStepFormWindow: <class 'account.MultiStepFormWindow.MultiStepFormWindow'>
+[2026-08-15 23:27:14.925]   ✅ ModernAccountPage: <class 'account.ModernAccountPage.ModernAccountPage'>
+[2026-08-15 23:27:14.925]   ✅ account_config: <account.account_config.AccountConfig object at 0x000001A02F625790>
+[2026-08-15 23:27:14.925]   ✅ sound_manager: <account.SoundManager.SoundManager object at 0x000001A038341910>
+[2026-08-15 23:27:14.925] 
+✅ تم استيراد جميع وحدات account بنجاح!
+[2026-08-15 23:27:14.925] 
+✅ ACCOUNT_AVAILABLE = True
+[2026-08-15 23:27:14.925] 
+============================================================
+[2026-08-15 23:27:14.930] 🔍 مرحلة 3: استيراد الوحدات الجذرية (config, token_manager, ui, browser, pdfviewer, graph, eyesai, tree)
+[2026-08-15 23:27:14.930] ============================================================
+[2026-08-15 23:27:14.930] 
+📦 محاولة استيراد الوحدات الجذرية...
+[2026-08-15 23:27:14.932] 
+📦 محاولة استيراد config...
+[2026-08-15 23:27:14.932]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py
+[2026-08-15 23:27:14.932]   ✅ config مستورد بنجاح
+[2026-08-15 23:27:14.933] 
+📦 محاولة استيراد token_manager...
+[2026-08-15 23:27:14.934]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\token_manager.py
+[2026-08-15 23:27:14.934]   ✅ token_manager مستورد بنجاح
+[2026-08-15 23:27:14.938] 
+📦 محاولة استيراد ui...
+[2026-08-15 23:27:14.939]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\ui.py
+[2026-08-15 23:27:15.160]   ✅ ui مستورد بنجاح
+[2026-08-15 23:27:15.171] 
+============================================================
+[2026-08-15 23:27:15.172] 🔍 مرحلة 4: استيراد وحدات المجلدات الفرعية (quiz, poll, chat, StudentManager, quizviewer, stream1, eyesai, feedback)
+[2026-08-15 23:27:15.172] ============================================================
+[2026-08-15 23:27:15.174] 
+📦 محاولة استيراد وحدات المجلدات الفرعية...
+[2026-08-15 23:27:15.174] 
+📦 محاولة استيراد quiz (quiz.quiz)...
+[2026-08-15 23:27:15.176]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quiz\quiz.py
+[2026-08-15 23:27:16.655]   ✅ quiz مستورد بنجاح
+[2026-08-15 23:27:16.661] 
+📦 محاولة استيراد poll (poll.poll)...
+[2026-08-15 23:27:16.661]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\poll\poll.py
+[2026-08-15 23:27:16.751]   ✅ poll مستورد بنجاح
+[2026-08-15 23:27:16.751] 
+📦 محاولة استيراد StudentManager (StudentManager.StudentManager)...
+[2026-08-15 23:27:16.761]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\StudentManager\StudentManager.py
+[2026-08-15 23:27:16.799]   ✅ StudentManager مستورد بنجاح
+[2026-08-15 23:27:16.799] 
+📦 محاولة استيراد quizviewer (quizviewer.quizviewer)...
+[2026-08-15 23:27:16.799]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quizviewer\quizviewer.py
+[2026-08-15 23:27:16.847]   ✅ quizviewer مستورد بنجاح
+[2026-08-15 23:27:16.847] 
+📦 محاولة استيراد stream1 (stream1.streamer)...
+[2026-08-15 23:27:16.854]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\stream1\streamer.py
+[2026-08-15 23:27:16.929]   ✅ stream1 مستورد بنجاح
+[2026-08-15 23:27:16.929] 
+📦 محاولة استيراد feedback (feedback.feedback)...
+[2026-08-15 23:27:16.936]   ⚠️ ملف غير موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\feedback\feedback.py
+[2026-08-15 23:27:16.937]   ✅ Created placeholder: C:\Users\Administrator\Desktop\latigo app\teacher pro\feedback\feedback.py
+[2026-08-15 23:27:16.980]   ✅ feedback مستورد بنجاح
+[2026-08-15 23:27:16.980] 
+============================================================
+[2026-08-15 23:27:16.980] 🔍 مرحلة 5: استيراد PySide6
+[2026-08-15 23:27:16.980] ============================================================
+[2026-08-15 23:27:17.022] 
+📦 محاولة استيراد PySide6...
+[2026-08-15 23:27:17.031]   ✅ PySide6 مستورد بنجاح
+[2026-08-15 23:27:17.031] 
+============================================================
+[2026-08-15 23:27:17.031] ✅ التشخيص مكتمل - بدء تهيئة التطبيق
+[2026-08-15 23:27:17.031] ============================================================
+[2026-08-15 23:27:43.334] 
+
+================================================================================
+[2026-08-15 23:27:43.334] 🚀 بدء تشغيل التطبيق مع التشخيص المتقدم
+[2026-08-15 23:27:43.336] ================================================================================
+[2026-08-15 23:27:43.336] ============================================================
+[2026-08-15 23:27:43.336] 🔍 sys.path عند بدء التشغيل (9 entries):
+[2026-08-15 23:27:43.337]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:27:43.337]   1: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:27:43.337]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:27:43.338]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:27:43.338]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:27:43.338]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:27:43.338]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:27:43.339]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:27:43.339]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:27:43.339] ============================================================
+[2026-08-15 23:27:43.339] 
+============================================================
+[2026-08-15 23:27:43.340] 🔍 مرحلة 1: التحقق من مجلد account
+[2026-08-15 23:27:43.340] ============================================================
+[2026-08-15 23:27:43.341]   BASE_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:27:43.341]   📁 C:\Users\Administrator\Desktop\latigo app\teacher pro\account → ✅ موجود (مجلد account)
+[2026-08-15 23:27:43.341]   📁 محتويات C:\Users\Administrator\Desktop\latigo app\teacher pro\account (محتويات account):
+[2026-08-15 23:27:43.343]     📁 account/
+[2026-08-15 23:27:43.343]     📄 account_config.py
+[2026-08-15 23:27:43.344]     📄 ApiWorker.py
+[2026-08-15 23:27:43.344]     📄 client2 - Copy.py
+[2026-08-15 23:27:43.344]     📄 client2.py
+[2026-08-15 23:27:43.345]     📄 LoginWindow.py
+[2026-08-15 23:27:43.345]     📄 ModernAccountPage.py
+[2026-08-15 23:27:43.345]     📄 MultiStepFormWindow.py
+[2026-08-15 23:27:43.346]     📄 SoundManager.py
+[2026-08-15 23:27:43.346]     📄 subscription.py
+[2026-08-15 23:27:43.346]     📄 TeacherProfileManager.py
+[2026-08-15 23:27:43.346]     📄 teacher_profile_errors.log
+[2026-08-15 23:27:43.348]     📄 ToggleSwitch.py
+[2026-08-15 23:27:43.348]     📄 token.txt
+[2026-08-15 23:27:43.348]     📄 token_data.json
+[2026-08-15 23:27:43.348]     📄 uploadervideo.py
+[2026-08-15 23:27:43.348]     📄 user_data.json
+[2026-08-15 23:27:43.350]     📄 __init__.py
+[2026-08-15 23:27:43.350]     📁 __pycache__/
+[2026-08-15 23:27:43.350] ✅ أضفنا C:\Users\Administrator\Desktop\latigo app\teacher pro\account إلى sys.path
+[2026-08-15 23:27:43.351] ============================================================
+[2026-08-15 23:27:43.351] 🔍 sys.path بعد إضافة account (10 entries):
+[2026-08-15 23:27:43.351]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 23:27:43.351]   1: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:27:43.351]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:27:43.351]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:27:43.351]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:27:43.353]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:27:43.353]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:27:43.354]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:27:43.354]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:27:43.354]   9: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:27:43.354] ============================================================
+[2026-08-15 23:27:43.355] 
+============================================================
+[2026-08-15 23:27:43.355] 🔍 مرحلة 2: استيراد وحدات account
+[2026-08-15 23:27:43.355] ============================================================
+[2026-08-15 23:27:43.355] 
+📦 محاولة استيراد account.client2...
+[2026-08-15 23:27:43.357]   استيراد TokenManager من account.client2
+[2026-08-15 23:27:44.258]   ✅ TokenManager مستورد بنجاح
+[2026-08-15 23:27:44.261] 
+📦 محاولة استيراد account.ApiWorker...
+[2026-08-15 23:27:44.262]   استيراد ApiWorker من account.ApiWorker
+[2026-08-15 23:27:44.263]   ✅ ApiWorker مستورد بنجاح
+[2026-08-15 23:27:44.264] 
+📦 محاولة استيراد account.LoginWindow...
+[2026-08-15 23:27:44.264]   استيراد LoginWindow من account.LoginWindow
+[2026-08-15 23:27:44.265]   ✅ LoginWindow مستورد بنجاح
+[2026-08-15 23:27:44.266] 
+📦 محاولة استيراد account.MultiStepFormWindow...
+[2026-08-15 23:27:44.267]   استيراد MultiStepFormWindow من account.MultiStepFormWindow
+[2026-08-15 23:27:44.267]   ✅ MultiStepFormWindow مستورد بنجاح
+[2026-08-15 23:27:44.267] 
+📦 محاولة استيراد account.ModernAccountPage...
+[2026-08-15 23:27:44.268]   استيراد ModernAccountPage من account.ModernAccountPage
+[2026-08-15 23:27:44.268]   ✅ ModernAccountPage مستورد بنجاح
+[2026-08-15 23:27:44.269] 
+📦 محاولة استيراد account.account_config...
+[2026-08-15 23:27:44.269]   استيراد account_config من account.account_config
+[2026-08-15 23:27:44.269]   ✅ account_config مستورد بنجاح
+[2026-08-15 23:27:44.271] 
+📦 محاولة استيراد account.SoundManager...
+[2026-08-15 23:27:44.271]   استيراد sound_manager من account.SoundManager
+[2026-08-15 23:27:44.272]   ✅ sound_manager مستورد بنجاح
+[2026-08-15 23:27:44.272] 
+============================================================
+[2026-08-15 23:27:44.273] 📊 ملخص استيراد وحدات account
+[2026-08-15 23:27:44.274] ============================================================
+[2026-08-15 23:27:44.274]   ✅ AccountTokenManager: <class 'account.client2.TokenManager'>
+[2026-08-15 23:27:44.274]   ✅ ApiWorker: <class 'account.ApiWorker.ApiWorker'>
+[2026-08-15 23:27:44.275]   ✅ LoginWindow: <class 'account.LoginWindow.LoginWindow'>
+[2026-08-15 23:27:44.276]   ✅ MultiStepFormWindow: <class 'account.MultiStepFormWindow.MultiStepFormWindow'>
+[2026-08-15 23:27:44.276]   ✅ ModernAccountPage: <class 'account.ModernAccountPage.ModernAccountPage'>
+[2026-08-15 23:27:44.276]   ✅ account_config: <account.account_config.AccountConfig object at 0x0000023020CF1890>
+[2026-08-15 23:27:44.277]   ✅ sound_manager: <account.SoundManager.SoundManager object at 0x000002302A9E1A50>
+[2026-08-15 23:27:44.277] 
+✅ تم استيراد جميع وحدات account بنجاح!
+[2026-08-15 23:27:44.277] 
+✅ ACCOUNT_AVAILABLE = True
+[2026-08-15 23:27:44.278] 
+============================================================
+[2026-08-15 23:27:44.278] 🔍 مرحلة 3: استيراد الوحدات الجذرية (config, token_manager, ui, browser, pdfviewer, graph, eyesai, tree)
+[2026-08-15 23:27:44.278] ============================================================
+[2026-08-15 23:27:44.279] 
+📦 محاولة استيراد الوحدات الجذرية...
+[2026-08-15 23:27:44.279] 
+📦 محاولة استيراد config...
+[2026-08-15 23:27:44.279]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py
+[2026-08-15 23:27:44.280]   ✅ config مستورد بنجاح
+[2026-08-15 23:27:44.280] 
+📦 محاولة استيراد token_manager...
+[2026-08-15 23:27:44.281]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\token_manager.py
+[2026-08-15 23:27:44.281]   ✅ token_manager مستورد بنجاح
+[2026-08-15 23:27:44.282] 
+📦 محاولة استيراد ui...
+[2026-08-15 23:27:44.283]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\ui.py
+[2026-08-15 23:27:44.304]   ✅ ui مستورد بنجاح
+[2026-08-15 23:27:44.305] 
+============================================================
+[2026-08-15 23:27:44.305] 🔍 مرحلة 4: استيراد وحدات المجلدات الفرعية (quiz, poll, chat, StudentManager, quizviewer, stream1, eyesai, feedback)
+[2026-08-15 23:27:44.305] ============================================================
+[2026-08-15 23:27:44.306] 
+📦 محاولة استيراد وحدات المجلدات الفرعية...
+[2026-08-15 23:27:44.306] 
+📦 محاولة استيراد quiz (quiz.quiz)...
+[2026-08-15 23:27:44.307]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quiz\quiz.py
+[2026-08-15 23:27:44.391]   ✅ quiz مستورد بنجاح
+[2026-08-15 23:27:44.392] 
+📦 محاولة استيراد poll (poll.poll)...
+[2026-08-15 23:27:44.392]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\poll\poll.py
+[2026-08-15 23:27:44.406]   ✅ poll مستورد بنجاح
+[2026-08-15 23:27:44.407] 
+📦 محاولة استيراد StudentManager (StudentManager.StudentManager)...
+[2026-08-15 23:27:44.408]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\StudentManager\StudentManager.py
+[2026-08-15 23:27:44.412]   ✅ StudentManager مستورد بنجاح
+[2026-08-15 23:27:44.413] 
+📦 محاولة استيراد quizviewer (quizviewer.quizviewer)...
+[2026-08-15 23:27:44.414]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quizviewer\quizviewer.py
+[2026-08-15 23:27:44.419]   ✅ quizviewer مستورد بنجاح
+[2026-08-15 23:27:44.420] 
+📦 محاولة استيراد stream1 (stream1.streamer)...
+[2026-08-15 23:27:44.421]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\stream1\streamer.py
+[2026-08-15 23:27:44.431]   ✅ stream1 مستورد بنجاح
+[2026-08-15 23:27:44.432] 
+📦 محاولة استيراد feedback (feedback.feedback)...
+[2026-08-15 23:27:44.432]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\feedback\feedback.py
+[2026-08-15 23:27:44.435]   ✅ feedback مستورد بنجاح
+[2026-08-15 23:27:44.436] 
+============================================================
+[2026-08-15 23:27:44.437] 🔍 مرحلة 5: استيراد PySide6
+[2026-08-15 23:27:44.437] ============================================================
+[2026-08-15 23:27:44.439] 
+📦 محاولة استيراد PySide6...
+[2026-08-15 23:27:44.441]   ✅ PySide6 مستورد بنجاح
+[2026-08-15 23:27:44.442] 
+============================================================
+[2026-08-15 23:27:44.444] ✅ التشخيص مكتمل - بدء تهيئة التطبيق
+[2026-08-15 23:27:44.444] ============================================================
+[2026-08-15 23:27:48.293] 🔧 AccountIntegrationWidget.__init__() called
+[2026-08-15 23:27:48.320]   ACCOUNT_AVAILABLE from config: True
+[2026-08-15 23:27:48.331]   Account available, scheduling auto-login check
+[2026-08-15 23:27:49.561] 🔍 check_auto_login() called
+[2026-08-15 23:27:49.588]   ACCOUNT_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 23:27:49.588]   token_txt_path = C:\Users\Administrator\Desktop\latigo app\teacher pro\account\token.txt
+[2026-08-15 23:27:49.785]   TokenManager.load_tokens() returned True
+[2026-08-15 23:27:49.786]   Found saved tokens, attempting auto-login...
+[2026-08-15 23:27:49.786]   show_loading_screen()
+[2026-08-15 23:27:49.790]   Updated account_config with saved tokens
+[2026-08-15 23:27:49.791] 🔍 validate_token_and_login() called, from_txt=False
+[2026-08-15 23:27:49.793]   api_base_url = https://localhost:8443
+[2026-08-15 23:27:49.793]   Started validation worker
+[2026-08-15 23:27:49.836]   Token validation response status: 200
+[2026-08-15 23:27:49.853]   on_response called
+[2026-08-15 23:27:49.854]   Token validated successfully
+[2026-08-15 23:27:50.378]   Set token manager with username abdollah.belhaj
+[2026-08-15 23:27:50.378]   Synced token with server
+[2026-08-15 23:27:50.379]   show_dashboard() called
+[2026-08-15 23:27:50.380]   Could not import page config: cannot import name 'config' from 'config' (C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py)
+[2026-08-15 23:27:50.663]   Synced language to dashboard: en
+[2026-08-15 23:27:50.738]   Created ModernAccountPage instance
+[2026-08-15 23:27:50.739]   Switched to dashboard
+[2026-08-15 23:28:05.483]   AccountIntegrationWidget.shutdown()
+[2026-08-15 23:28:05.490]   AccountIntegrationWidget shut down
+[2026-08-15 23:34:17.610] 
+
+================================================================================
+[2026-08-15 23:34:17.612] 🚀 بدء تشغيل التطبيق مع التشخيص المتقدم
+[2026-08-15 23:34:17.614] ================================================================================
+[2026-08-15 23:34:17.620] ============================================================
+[2026-08-15 23:34:17.620] 🔍 sys.path عند بدء التشغيل (9 entries):
+[2026-08-15 23:34:17.625]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:34:17.625]   1: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:34:17.627]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:34:17.627]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:34:17.628]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:34:17.628]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:34:17.628]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:34:17.628]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:34:17.628]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:34:17.628] ============================================================
+[2026-08-15 23:34:17.628] 
+============================================================
+[2026-08-15 23:34:17.628] 🔍 مرحلة 1: التحقق من مجلد account
+[2026-08-15 23:34:17.628] ============================================================
+[2026-08-15 23:34:17.635]   BASE_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:34:17.636]   📁 C:\Users\Administrator\Desktop\latigo app\teacher pro\account → ✅ موجود (مجلد account)
+[2026-08-15 23:34:17.636]   📁 محتويات C:\Users\Administrator\Desktop\latigo app\teacher pro\account (محتويات account):
+[2026-08-15 23:34:17.638]     📁 account/
+[2026-08-15 23:34:17.638]     📄 account_config.py
+[2026-08-15 23:34:17.638]     📄 ApiWorker.py
+[2026-08-15 23:34:17.640]     📄 client2 - Copy.py
+[2026-08-15 23:34:17.642]     📄 client2.py
+[2026-08-15 23:34:17.644]     📄 LoginWindow.py
+[2026-08-15 23:34:17.647]     📄 ModernAccountPage.py
+[2026-08-15 23:34:17.647]     📄 MultiStepFormWindow.py
+[2026-08-15 23:34:17.648]     📄 SoundManager.py
+[2026-08-15 23:34:17.651]     📄 subscription.py
+[2026-08-15 23:34:17.651]     📄 TeacherProfileManager.py
+[2026-08-15 23:34:17.655]     📄 teacher_profile_errors.log
+[2026-08-15 23:34:17.658]     📄 ToggleSwitch.py
+[2026-08-15 23:34:17.660]     📄 token_data.json
+[2026-08-15 23:34:17.661]     📄 uploadervideo.py
+[2026-08-15 23:34:17.663]     📄 user_data.json
+[2026-08-15 23:34:17.664]     📄 __init__.py
+[2026-08-15 23:34:17.665]     📁 __pycache__/
+[2026-08-15 23:34:17.665] ✅ أضفنا C:\Users\Administrator\Desktop\latigo app\teacher pro\account إلى sys.path
+[2026-08-15 23:34:17.670] ============================================================
+[2026-08-15 23:34:17.672] 🔍 sys.path بعد إضافة account (10 entries):
+[2026-08-15 23:34:17.673]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 23:34:17.673]   1: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:34:17.676]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:34:17.676]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:34:17.676]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:34:17.676]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:34:17.676]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:34:17.676]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:34:17.681]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:34:17.681]   9: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:34:17.683] ============================================================
+[2026-08-15 23:34:17.684] 
+============================================================
+[2026-08-15 23:34:17.684] 🔍 مرحلة 2: استيراد وحدات account
+[2026-08-15 23:34:17.684] ============================================================
+[2026-08-15 23:34:17.684] 
+📦 محاولة استيراد account.client2...
+[2026-08-15 23:34:17.691]   استيراد TokenManager من account.client2
+[2026-08-15 23:34:19.515]   ✅ TokenManager مستورد بنجاح
+[2026-08-15 23:34:19.517] 
+📦 محاولة استيراد account.ApiWorker...
+[2026-08-15 23:34:19.522]   استيراد ApiWorker من account.ApiWorker
+[2026-08-15 23:34:19.522]   ✅ ApiWorker مستورد بنجاح
+[2026-08-15 23:34:19.528] 
+📦 محاولة استيراد account.LoginWindow...
+[2026-08-15 23:34:19.528]   استيراد LoginWindow من account.LoginWindow
+[2026-08-15 23:34:19.533]   ✅ LoginWindow مستورد بنجاح
+[2026-08-15 23:34:19.539] 
+📦 محاولة استيراد account.MultiStepFormWindow...
+[2026-08-15 23:34:19.555]   استيراد MultiStepFormWindow من account.MultiStepFormWindow
+[2026-08-15 23:34:19.557]   ✅ MultiStepFormWindow مستورد بنجاح
+[2026-08-15 23:34:19.565] 
+📦 محاولة استيراد account.ModernAccountPage...
+[2026-08-15 23:34:19.568]   استيراد ModernAccountPage من account.ModernAccountPage
+[2026-08-15 23:34:19.574]   ✅ ModernAccountPage مستورد بنجاح
+[2026-08-15 23:34:19.574] 
+📦 محاولة استيراد account.account_config...
+[2026-08-15 23:34:19.574]   استيراد account_config من account.account_config
+[2026-08-15 23:34:19.582]   ✅ account_config مستورد بنجاح
+[2026-08-15 23:34:19.592] 
+📦 محاولة استيراد account.SoundManager...
+[2026-08-15 23:34:19.595]   استيراد sound_manager من account.SoundManager
+[2026-08-15 23:34:19.595]   ✅ sound_manager مستورد بنجاح
+[2026-08-15 23:34:19.595] 
+============================================================
+[2026-08-15 23:34:19.599] 📊 ملخص استيراد وحدات account
+[2026-08-15 23:34:19.601] ============================================================
+[2026-08-15 23:34:19.608]   ✅ AccountTokenManager: <class 'account.client2.TokenManager'>
+[2026-08-15 23:34:19.609]   ✅ ApiWorker: <class 'account.ApiWorker.ApiWorker'>
+[2026-08-15 23:34:19.611]   ✅ LoginWindow: <class 'account.LoginWindow.LoginWindow'>
+[2026-08-15 23:34:19.615]   ✅ MultiStepFormWindow: <class 'account.MultiStepFormWindow.MultiStepFormWindow'>
+[2026-08-15 23:34:19.622]   ✅ ModernAccountPage: <class 'account.ModernAccountPage.ModernAccountPage'>
+[2026-08-15 23:34:19.625]   ✅ account_config: <account.account_config.AccountConfig object at 0x000001E77FE01850>
+[2026-08-15 23:34:19.625]   ✅ sound_manager: <account.SoundManager.SoundManager object at 0x000001E70AFD1A90>
+[2026-08-15 23:34:19.625] 
+✅ تم استيراد جميع وحدات account بنجاح!
+[2026-08-15 23:34:19.625] 
+✅ ACCOUNT_AVAILABLE = True
+[2026-08-15 23:34:19.629] 
+============================================================
+[2026-08-15 23:34:19.629] 🔍 مرحلة 3: استيراد الوحدات الجذرية (config, token_manager, ui, browser, pdfviewer, graph, eyesai, tree)
+[2026-08-15 23:34:19.630] ============================================================
+[2026-08-15 23:34:19.630] 
+📦 محاولة استيراد الوحدات الجذرية...
+[2026-08-15 23:34:19.632] 
+📦 محاولة استيراد config...
+[2026-08-15 23:34:19.632]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py
+[2026-08-15 23:34:19.634]   ✅ config مستورد بنجاح
+[2026-08-15 23:34:19.636] 
+📦 محاولة استيراد token_manager...
+[2026-08-15 23:34:19.641]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\token_manager.py
+[2026-08-15 23:34:19.641]   ✅ token_manager مستورد بنجاح
+[2026-08-15 23:34:19.643] 
+📦 محاولة استيراد ui...
+[2026-08-15 23:34:19.645]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\ui.py
+[2026-08-15 23:34:19.706]   ✅ ui مستورد بنجاح
+[2026-08-15 23:34:19.710] 
+============================================================
+[2026-08-15 23:34:19.711] 🔍 مرحلة 4: استيراد وحدات المجلدات الفرعية (quiz, poll, chat, StudentManager, quizviewer, stream1, eyesai, feedback)
+[2026-08-15 23:34:19.712] ============================================================
+[2026-08-15 23:34:19.712] 
+📦 محاولة استيراد وحدات المجلدات الفرعية...
+[2026-08-15 23:34:19.712] 
+📦 محاولة استيراد quiz (quiz.quiz)...
+[2026-08-15 23:34:19.712]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quiz\quiz.py
+[2026-08-15 23:34:19.924]   ✅ quiz مستورد بنجاح
+[2026-08-15 23:34:19.927] 
+📦 محاولة استيراد poll (poll.poll)...
+[2026-08-15 23:34:19.927]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\poll\poll.py
+[2026-08-15 23:34:19.999]   ✅ poll مستورد بنجاح
+[2026-08-15 23:34:20.007] 
+📦 محاولة استيراد StudentManager (StudentManager.StudentManager)...
+[2026-08-15 23:34:20.009]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\StudentManager\StudentManager.py
+[2026-08-15 23:34:20.025]   ✅ StudentManager مستورد بنجاح
+[2026-08-15 23:34:20.025] 
+📦 محاولة استيراد quizviewer (quizviewer.quizviewer)...
+[2026-08-15 23:34:20.039]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quizviewer\quizviewer.py
+[2026-08-15 23:34:20.053]   ✅ quizviewer مستورد بنجاح
+[2026-08-15 23:34:20.059] 
+📦 محاولة استيراد stream1 (stream1.streamer)...
+[2026-08-15 23:34:20.063]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\stream1\streamer.py
+[2026-08-15 23:34:20.079]   ✅ stream1 مستورد بنجاح
+[2026-08-15 23:34:20.087] 
+============================================================
+[2026-08-15 23:34:20.088] 🔍 مرحلة 5: استيراد PySide6
+[2026-08-15 23:34:20.089] ============================================================
+[2026-08-15 23:34:20.097] 
+📦 محاولة استيراد PySide6...
+[2026-08-15 23:34:20.102]   ✅ PySide6 مستورد بنجاح
+[2026-08-15 23:34:20.111] 
+============================================================
+[2026-08-15 23:34:20.115] ✅ التشخيص مكتمل - بدء تهيئة التطبيق
+[2026-08-15 23:34:20.118] ============================================================
+[2026-08-15 23:34:27.549] 🔧 AccountIntegrationWidget.__init__() called
+[2026-08-15 23:34:27.553]   ACCOUNT_AVAILABLE from config: True
+[2026-08-15 23:34:27.555]   Account available, scheduling auto-login check
+[2026-08-15 23:34:30.356] 🔍 check_auto_login() called
+[2026-08-15 23:34:30.539]   ACCOUNT_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 23:34:30.723]   token_txt_path = C:\Users\Administrator\Desktop\latigo app\teacher pro\account\token.txt
+[2026-08-15 23:34:31.669]   TokenManager.load_tokens() returned True
+[2026-08-15 23:34:31.693]   Found saved tokens, attempting auto-login...
+[2026-08-15 23:34:31.703]   show_loading_screen()
+[2026-08-15 23:34:31.717]   Updated account_config with saved tokens
+[2026-08-15 23:34:31.720] 🔍 validate_token_and_login() called, from_txt=False
+[2026-08-15 23:34:31.729]   api_base_url = https://localhost:8443
+[2026-08-15 23:34:31.734]   Started validation worker
+[2026-08-15 23:34:31.909]   Token validation response status: 200
+[2026-08-15 23:34:32.034]   on_response called
+[2026-08-15 23:34:32.036]   Token validated successfully
+[2026-08-15 23:34:32.532]   Set token manager with username abdollah.belhaj
+[2026-08-15 23:34:32.534]   Synced token with server
+[2026-08-15 23:34:32.534]   show_dashboard() called
+[2026-08-15 23:34:32.537]   Could not import page config: cannot import name 'config' from 'config' (C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py)
+[2026-08-15 23:34:32.815]   Synced language to dashboard: en
+[2026-08-15 23:34:32.936]   Created ModernAccountPage instance
+[2026-08-15 23:34:32.942]   Switched to dashboard
+[2026-08-15 23:35:19.412] 
+
+================================================================================
+[2026-08-15 23:35:19.412] 🚀 بدء تشغيل التطبيق مع التشخيص المتقدم
+[2026-08-15 23:35:19.414] ================================================================================
+[2026-08-15 23:35:19.415] ============================================================
+[2026-08-15 23:35:19.415] 🔍 sys.path عند بدء التشغيل (9 entries):
+[2026-08-15 23:35:19.417]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:35:19.417]   1: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:35:19.417]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:35:19.417]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:35:19.424]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:35:19.424]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:35:19.424]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:35:19.424]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:35:19.426]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:35:19.426] ============================================================
+[2026-08-15 23:35:19.426] 
+============================================================
+[2026-08-15 23:35:19.427] 🔍 مرحلة 1: التحقق من مجلد account
+[2026-08-15 23:35:19.427] ============================================================
+[2026-08-15 23:35:19.428]   BASE_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:35:19.428]   📁 C:\Users\Administrator\Desktop\latigo app\teacher pro\account → ✅ موجود (مجلد account)
+[2026-08-15 23:35:19.428]   📁 محتويات C:\Users\Administrator\Desktop\latigo app\teacher pro\account (محتويات account):
+[2026-08-15 23:35:19.429]     📁 account/
+[2026-08-15 23:35:19.429]     📄 account_config.py
+[2026-08-15 23:35:19.429]     📄 ApiWorker.py
+[2026-08-15 23:35:19.431]     📄 client2 - Copy.py
+[2026-08-15 23:35:19.431]     📄 client2.py
+[2026-08-15 23:35:19.431]     📄 LoginWindow.py
+[2026-08-15 23:35:19.432]     📄 ModernAccountPage.py
+[2026-08-15 23:35:19.434]     📄 MultiStepFormWindow.py
+[2026-08-15 23:35:19.434]     📄 SoundManager.py
+[2026-08-15 23:35:19.434]     📄 subscription.py
+[2026-08-15 23:35:19.434]     📄 TeacherProfileManager.py
+[2026-08-15 23:35:19.434]     📄 teacher_profile_errors.log
+[2026-08-15 23:35:19.438]     📄 ToggleSwitch.py
+[2026-08-15 23:35:19.438]     📄 token_data.json
+[2026-08-15 23:35:19.438]     📄 uploadervideo.py
+[2026-08-15 23:35:19.439]     📄 user_data.json
+[2026-08-15 23:35:19.439]     📄 __init__.py
+[2026-08-15 23:35:19.439]     📁 __pycache__/
+[2026-08-15 23:35:19.441] ✅ أضفنا C:\Users\Administrator\Desktop\latigo app\teacher pro\account إلى sys.path
+[2026-08-15 23:35:19.441] ============================================================
+[2026-08-15 23:35:19.441] 🔍 sys.path بعد إضافة account (10 entries):
+[2026-08-15 23:35:19.443]   0: C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 23:35:19.443]   1: C:\Users\Administrator\Desktop\latigo app\teacher pro
+[2026-08-15 23:35:19.444]   2: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\python311.zip
+[2026-08-15 23:35:19.444]   3: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\DLLs
+[2026-08-15 23:35:19.444]   4: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib
+[2026-08-15 23:35:19.445]   5: C:\Users\Administrator\AppData\Local\Programs\Python\Python311
+[2026-08-15 23:35:19.445]   6: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages
+[2026-08-15 23:35:19.445]   7: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32
+[2026-08-15 23:35:19.447]   8: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\win32\lib
+[2026-08-15 23:35:19.447]   9: C:\Users\Administrator\AppData\Local\Programs\Python\Python311\Lib\site-packages\Pythonwin
+[2026-08-15 23:35:19.447] ============================================================
+[2026-08-15 23:35:19.448] 
+============================================================
+[2026-08-15 23:35:19.448] 🔍 مرحلة 2: استيراد وحدات account
+[2026-08-15 23:35:19.448] ============================================================
+[2026-08-15 23:35:19.450] 
+📦 محاولة استيراد account.client2...
+[2026-08-15 23:35:19.450]   استيراد TokenManager من account.client2
+[2026-08-15 23:35:20.468]   ✅ TokenManager مستورد بنجاح
+[2026-08-15 23:35:20.474] 
+📦 محاولة استيراد account.ApiWorker...
+[2026-08-15 23:35:20.480]   استيراد ApiWorker من account.ApiWorker
+[2026-08-15 23:35:20.480]   ✅ ApiWorker مستورد بنجاح
+[2026-08-15 23:35:20.490] 
+📦 محاولة استيراد account.LoginWindow...
+[2026-08-15 23:35:20.494]   استيراد LoginWindow من account.LoginWindow
+[2026-08-15 23:35:20.496]   ✅ LoginWindow مستورد بنجاح
+[2026-08-15 23:35:20.500] 
+📦 محاولة استيراد account.MultiStepFormWindow...
+[2026-08-15 23:35:20.500]   استيراد MultiStepFormWindow من account.MultiStepFormWindow
+[2026-08-15 23:35:20.506]   ✅ MultiStepFormWindow مستورد بنجاح
+[2026-08-15 23:35:20.510] 
+📦 محاولة استيراد account.ModernAccountPage...
+[2026-08-15 23:35:20.513]   استيراد ModernAccountPage من account.ModernAccountPage
+[2026-08-15 23:35:20.513]   ✅ ModernAccountPage مستورد بنجاح
+[2026-08-15 23:35:20.513] 
+📦 محاولة استيراد account.account_config...
+[2026-08-15 23:35:20.517]   استيراد account_config من account.account_config
+[2026-08-15 23:35:20.518]   ✅ account_config مستورد بنجاح
+[2026-08-15 23:35:20.518] 
+📦 محاولة استيراد account.SoundManager...
+[2026-08-15 23:35:20.521]   استيراد sound_manager من account.SoundManager
+[2026-08-15 23:35:20.523]   ✅ sound_manager مستورد بنجاح
+[2026-08-15 23:35:20.525] 
+============================================================
+[2026-08-15 23:35:20.525] 📊 ملخص استيراد وحدات account
+[2026-08-15 23:35:20.525] ============================================================
+[2026-08-15 23:35:20.525]   ✅ AccountTokenManager: <class 'account.client2.TokenManager'>
+[2026-08-15 23:35:20.525]   ✅ ApiWorker: <class 'account.ApiWorker.ApiWorker'>
+[2026-08-15 23:35:20.525]   ✅ LoginWindow: <class 'account.LoginWindow.LoginWindow'>
+[2026-08-15 23:35:20.525]   ✅ MultiStepFormWindow: <class 'account.MultiStepFormWindow.MultiStepFormWindow'>
+[2026-08-15 23:35:20.525]   ✅ ModernAccountPage: <class 'account.ModernAccountPage.ModernAccountPage'>
+[2026-08-15 23:35:20.525]   ✅ account_config: <account.account_config.AccountConfig object at 0x0000023E3BD11850>
+[2026-08-15 23:35:20.525]   ✅ sound_manager: <account.SoundManager.SoundManager object at 0x0000023E45A91A90>
+[2026-08-15 23:35:20.525] 
+✅ تم استيراد جميع وحدات account بنجاح!
+[2026-08-15 23:35:20.537] 
+✅ ACCOUNT_AVAILABLE = True
+[2026-08-15 23:35:20.540] 
+============================================================
+[2026-08-15 23:35:20.542] 🔍 مرحلة 3: استيراد الوحدات الجذرية (config, token_manager, ui, browser, pdfviewer, graph, eyesai, tree)
+[2026-08-15 23:35:20.542] ============================================================
+[2026-08-15 23:35:20.544] 
+📦 محاولة استيراد الوحدات الجذرية...
+[2026-08-15 23:35:20.544] 
+📦 محاولة استيراد config...
+[2026-08-15 23:35:20.546]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py
+[2026-08-15 23:35:20.547]   ✅ config مستورد بنجاح
+[2026-08-15 23:35:20.547] 
+📦 محاولة استيراد token_manager...
+[2026-08-15 23:35:20.549]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\token_manager.py
+[2026-08-15 23:35:20.549]   ✅ token_manager مستورد بنجاح
+[2026-08-15 23:35:20.554] 
+📦 محاولة استيراد ui...
+[2026-08-15 23:35:20.554]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\ui.py
+[2026-08-15 23:35:20.592]   ✅ ui مستورد بنجاح
+[2026-08-15 23:35:20.593] 
+============================================================
+[2026-08-15 23:35:20.593] 🔍 مرحلة 4: استيراد وحدات المجلدات الفرعية (quiz, poll, chat, StudentManager, quizviewer, stream1, eyesai, feedback)
+[2026-08-15 23:35:20.593] ============================================================
+[2026-08-15 23:35:20.593] 
+📦 محاولة استيراد وحدات المجلدات الفرعية...
+[2026-08-15 23:35:20.597] 
+📦 محاولة استيراد quiz (quiz.quiz)...
+[2026-08-15 23:35:20.598]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quiz\quiz.py
+[2026-08-15 23:35:20.727]   ✅ quiz مستورد بنجاح
+[2026-08-15 23:35:20.727] 
+📦 محاولة استيراد poll (poll.poll)...
+[2026-08-15 23:35:20.737]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\poll\poll.py
+[2026-08-15 23:35:20.758]   ✅ poll مستورد بنجاح
+[2026-08-15 23:35:20.770] 
+📦 محاولة استيراد StudentManager (StudentManager.StudentManager)...
+[2026-08-15 23:35:20.772]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\StudentManager\StudentManager.py
+[2026-08-15 23:35:20.782]   ✅ StudentManager مستورد بنجاح
+[2026-08-15 23:35:20.782] 
+📦 محاولة استيراد quizviewer (quizviewer.quizviewer)...
+[2026-08-15 23:35:20.782]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\quizviewer\quizviewer.py
+[2026-08-15 23:35:20.797]   ✅ quizviewer مستورد بنجاح
+[2026-08-15 23:35:20.797] 
+📦 محاولة استيراد stream1 (stream1.streamer)...
+[2026-08-15 23:35:20.804]   📄 ملف موجود: C:\Users\Administrator\Desktop\latigo app\teacher pro\stream1\streamer.py
+[2026-08-15 23:35:20.821]   ✅ stream1 مستورد بنجاح
+[2026-08-15 23:35:20.823] 
+============================================================
+[2026-08-15 23:35:20.823] 🔍 مرحلة 5: استيراد PySide6
+[2026-08-15 23:35:20.825] ============================================================
+[2026-08-15 23:35:20.827] 
+📦 محاولة استيراد PySide6...
+[2026-08-15 23:35:20.831]   ✅ PySide6 مستورد بنجاح
+[2026-08-15 23:35:20.833] 
+============================================================
+[2026-08-15 23:35:20.833] ✅ التشخيص مكتمل - بدء تهيئة التطبيق
+[2026-08-15 23:35:20.837] ============================================================
+[2026-08-15 23:35:25.780] 🔧 AccountIntegrationWidget.__init__() called
+[2026-08-15 23:35:25.781]   ACCOUNT_AVAILABLE from config: True
+[2026-08-15 23:35:25.782]   Account available, scheduling auto-login check
+[2026-08-15 23:35:26.929] 🔍 check_auto_login() called
+[2026-08-15 23:35:26.929]   ACCOUNT_DIR = C:\Users\Administrator\Desktop\latigo app\teacher pro\account
+[2026-08-15 23:35:26.930]   token_txt_path = C:\Users\Administrator\Desktop\latigo app\teacher pro\account\token.txt
+[2026-08-15 23:35:27.129]   TokenManager.load_tokens() returned True
+[2026-08-15 23:35:27.130]   Found saved tokens, attempting auto-login...
+[2026-08-15 23:35:27.131]   show_loading_screen()
+[2026-08-15 23:35:27.140]   Updated account_config with saved tokens
+[2026-08-15 23:35:27.140] 🔍 validate_token_and_login() called, from_txt=False
+[2026-08-15 23:35:27.141]   api_base_url = https://localhost:8443
+[2026-08-15 23:35:27.142]   Started validation worker
+[2026-08-15 23:35:27.182]   Token validation response status: 200
+[2026-08-15 23:35:27.197]   on_response called
+[2026-08-15 23:35:27.198]   Token validated successfully
+[2026-08-15 23:35:27.748]   Set token manager with username abdollah.belhaj
+[2026-08-15 23:35:27.750]   Synced token with server
+[2026-08-15 23:35:27.751]   show_dashboard() called
+[2026-08-15 23:35:27.754]   Could not import page config: cannot import name 'config' from 'config' (C:\Users\Administrator\Desktop\latigo app\teacher pro\config.py)
+[2026-08-15 23:35:28.040]   Synced language to dashboard: en
+[2026-08-15 23:35:28.107]   Created ModernAccountPage instance
+[2026-08-15 23:35:28.108]   Switched to dashboard
+[2026-08-15 23:35:42.637]   AccountIntegrationWidget.shutdown()
+[2026-08-15 23:35:42.640]   AccountIntegrationWidget shut down
